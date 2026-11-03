@@ -9,7 +9,7 @@ import { LandingCtaBanner } from "@/components/landing/cta-banner";
 import { LandingFooter } from "@/components/landing/footer";
 
 export const metadata: Metadata = {
-  title: "ChatApp — Real-Time Team Messaging",
+  title: "Show Me",
   description:
     "Direct messages and group channels with sub-second WebSocket delivery. No polling, no spinners — just conversation. Try with pre-seeded demo accounts.",
 };

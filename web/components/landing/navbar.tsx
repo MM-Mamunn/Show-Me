@@ -37,13 +37,13 @@ export function LandingNavbar() {
           <Link
             href="/"
             className="flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 rounded-lg"
-            aria-label="ChatApp home"
+            aria-label="Show Me home"
           >
             <div className="size-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white group-hover:bg-indigo-500 transition-colors">
               <MessageSquareIcon className="w-4 h-4" />
             </div>
             <span className="text-sm font-semibold text-white tracking-tight">
-              ChatApp
+              Show Me
             </span>
           </Link>
 

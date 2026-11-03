@@ -203,7 +203,7 @@ export function LandingHero() {
                 </div>
                 <div className="flex-1 text-center">
                   <span className="text-[11px] text-slate-500 font-medium">
-                    ChatApp — Team Space
+                    Show Me — Team Space
                   </span>
                 </div>
                 <div className="flex items-center gap-1.5 text-[11px] text-emerald-400">

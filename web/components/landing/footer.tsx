@@ -15,7 +15,7 @@ export function LandingFooter() {
               <div className="size-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
                 <MessageSquareIcon className="w-3.5 h-3.5" />
               </div>
-              <span className="text-sm font-semibold text-white">ChatApp</span>
+              <span className="text-sm font-semibold text-white">Show Me</span>
             </div>
             <p className="text-slate-500 leading-relaxed max-w-xs">
               Sub-second team messaging with WebSocket real-time delivery,
@@ -72,7 +72,7 @@ export function LandingFooter() {
 
         {/* Bottom bar */}
         <div className="pt-8 border-t border-white/[0.04] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[11px] text-slate-600">
-          <span>© 2026 ChatApp · Built for effortless team communication.</span>
+          <span>© 2026 Show Me · Built for effortless team communication.</span>
           <span>Real-time · Encrypted · Distraction-free</span>
         </div>
       </div>

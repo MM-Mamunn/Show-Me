@@ -216,7 +216,7 @@ export function AuthCard({ onSuccess }: AuthCardProps) {
               </div>
               <div>
                 <CardTitle className="text-xl font-bold tracking-tight">
-                  ChatApp
+                  Show Me
                 </CardTitle>
                 <CardDescription className="text-xs">
                   Authenticated Realtime Messaging
